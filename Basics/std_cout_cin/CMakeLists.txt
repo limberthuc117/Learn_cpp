@@ -1,0 +1,1 @@
+add_executable(std_cout_cin main.cpp)
